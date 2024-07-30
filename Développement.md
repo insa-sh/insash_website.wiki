@@ -8,7 +8,7 @@
 
 ## Cloner le repo git
 
-- Ouvrir le terminal dans le dossier où vous voulez stocker les fichiers du site (màj+clic droit -> ouvrir dans un terminal)
+- Ouvrir le terminal dans le dossier où vous voulez stocker les fichiers du site (maj+clic droit -> ouvrir dans un terminal)
 - `git clone https://github.com/insa-sh/insash_website.git` pour récupérer les fichiers
 
 > Vous pouvez maintenant explorer l'arborescence du site
