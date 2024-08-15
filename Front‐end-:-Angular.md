@@ -1,0 +1,1 @@
+Détailler le fonctionnement du front-end
